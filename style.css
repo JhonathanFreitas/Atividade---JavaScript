@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+h1{
+    margin-bottom: 20px;
+    color: #222;
+}
+
+form{
+    width: 500px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.15);
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+input{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+button{
+    padding: 12px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover{
+    background: #333;
+}
+#totalaluno{
+    margin-top: 5px;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+table{
+    width: 900px;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,.15);
+}
+
+th{
+    background: #000;
+    color: #fff;
+}
+
+th,
+td{
+    padding: 12px;
+    border: 1px solid #767676;
+    text-align: center;
+}
+
+tr:nth-child(even){
+    background: #f7f7f7;
+}
+
+tr:hover{
+    background: #efefef;
+}
+
+.aprovado{
+    color: green;
+    font-weight: bold;
+}
+
+.reprovado{
+    color: red;
+    font-weight: bold;
+}
